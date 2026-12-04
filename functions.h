@@ -1,6 +1,30 @@
-/* write the function declarations here after writing
-the function definitions in functions.cpp, DO NOT ONLY
- WRITE THEM IN FUNCTIONS.CPPOTHERWISE THEY WILL NOT 
- BE ACCESSIBLE FROM OTHER FILES.*/
- //an example function declaration is given below, you can write your own function declarations in a similar way.
-int add(int a, int b);
+#ifndef FUNCTION_H
+#define FUNCTION_H
+
+int generateID();
+void inputName();
+void inputAge();
+void inputProblem();
+void setPriority();
+void storeID(int id);
+void increaseCount();
+void displayMessage();
+void registerPatient();
+
+int findPatient(int id);
+void searchPatient();
+
+void updateName(int i);
+void updateAge(int i);
+void updateProblem(int i);
+void updatePatient();
+
+void sortPatientsByPriority();
+void displayPatientsRecursive(int i);
+void displayPatients();
+
+bool checkAge(int age);
+bool checkChoice(int choice);
+bool checkPatient(int id);
+
+#endif
