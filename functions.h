@@ -1,12 +1,38 @@
-#ifndef PHARMACY_H
-#define PHARMACY_H
+#ifndef FUNCTION_H
+#define FUNCTION_H
 
 #include <string>
 using namespace std;
 
-const int MAX = 100;
+int generateID();
+void inputName();
+void inputAge();
+void inputProblem();
+void setPriority();
+void storeID(int id);
+void increaseCount();
+void displayMessage();
+void registerPatient();
 
-// Shared global variables (defined in pharmacy.cpp)
+int findPatient(int id);
+void searchPatient();
+
+void updateName(int i);
+void updateAge(int i);
+void updateProblem(int i);
+void updatePatient();
+
+void sortPatientsByPriority();
+void displayPatientsRecursive(int i);
+void displayPatients();
+
+bool checkAge(int age);
+bool checkChoice(int choice);
+bool checkPatient(int id);
+
+// Yahya Function.h
+const int MAX = 100;
+// Shared global variables (defined in functions.cpp)
 extern string medName[MAX];
 extern double medPrice[MAX];
 extern int medQty[MAX];
@@ -22,5 +48,6 @@ void m3_expiryAlert();
 void m3_lowStockAlert();
 void m3_sortByPrice();
 void m3_printStock();
+double yahyamain();
 
 #endif
