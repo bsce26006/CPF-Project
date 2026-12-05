@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include "Function.h"
 #include "functions.h"
 using namespace std;
 
@@ -581,49 +580,3 @@ void m3_printStock() {
              << status << endl;
     }
 }
-double yahyamain () {
-//yahya main
-    cout << "Enter today's month (1-12): ";
-    cin >> curMonth;
-    cout << "Enter today's year: ";
-    cin >> curYear;
-
-    int choice = -1;
-
-    while (choice != 0) {
-        cout << "\n--- PHARMACY MENU ---" << endl;
-        cout << "1. Add / Restock Medicine" << endl;
-        cout << "2. Sell Medicine" << endl;
-        cout << "3. Expiry Alerts" << endl;
-        cout << "4. Low Stock Alerts" << endl;
-        cout << "5. Sort by Price" << endl;
-        cout << "6. Print Stock Table" << endl;
-        cout << "0. Exit" << endl;
-        cout << "Enter choice: ";
-        cin >> choice;
-
-        //yahya main
-
-        if (choice == 1) {
-            m3_addMedicine();
-        } else if (choice == 2) {
-            m3_sellMedicine();
-        } else if (choice == 3) {
-            m3_expiryAlert();
-        } else if (choice == 4) {
-            m3_lowStockAlert();
-        } else if (choice == 5) {
-            m3_sortByPrice();
-        } else if (choice == 6) {
-            m3_printStock();
-        } else if (choice == 0) {
-            cout << "Goodbye!" << endl;
-        } else {
-            cout << "Invalid choice!" << endl;
-        }
-    }
-}
-    //yahya main
-
-
-
